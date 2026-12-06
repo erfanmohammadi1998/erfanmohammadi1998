@@ -12,6 +12,22 @@
 
 ---
 
+## Start here
+
+I build Python backends for business workflows: Django REST APIs, SQL Server performance tuning, and document assistants that retrieve relevant passages before generating an answer.
+
+| Project | What to look at |
+| --- | --- |
+| [Avana](https://erfanmohammadi.ir/en/projects/avana-language-academy/) | **Case study** · Multi-tenant SaaS for training schools, with separate access by school and role. |
+| [Market Radar](https://erfanmohammadi.ir/en/projects/market-intelligence-platform/) | **Case study** · A competitor-price pipeline whose dashboard results trace back to source records. |
+| [AI Assistant](https://erfanmohammadi.ir/en/projects/ai-assistant/) | **Case study** · Document retrieval with Django, PostgreSQL/pgvector, and local models served through Ollama. |
+| [Rangnama](https://github.com/erfanmohammadi1998/rangnama) | **GitHub repository** · FastAPI and computer vision for previewing paint colors on real photos. |
+| [HodhodShare](https://github.com/erfanmohammadi1998/HodhodShare) | **GitHub repository** · A Python/Flask utility for transferring files over local Wi-Fi by scanning a QR code. |
+
+[Portfolio in English](https://erfanmohammadi.ir/en/) · [نمونه‌کارها به فارسی](https://erfanmohammadi.ir/fa/)
+
+---
+
 ## About me
 
 I'm a backend developer with **4+ years of professional experience** building in-house enterprise software for an industrial manufacturer. My work centers on **Python/Django, REST APIs and Microsoft SQL Server**, and I take a system from requirements and data modelling through performance tuning to deployment.
