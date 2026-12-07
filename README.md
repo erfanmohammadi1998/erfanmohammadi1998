@@ -30,7 +30,7 @@ I build Python backends for business workflows: Django REST APIs, SQL Server per
 
 ## About me
 
-I'm a backend developer with **4+ years of professional experience** building in-house enterprise software for an industrial manufacturer. My work centers on **Python/Django, REST APIs and Microsoft SQL Server**, and I take a system from requirements and data modelling through performance tuning to deployment.
+I've been building in-house enterprise software professionally for an industrial manufacturer since **July 2022**. My work centers on **Python/Django, REST APIs and Microsoft SQL Server**, and I take a system from requirements and data modelling through performance tuning to deployment.
 
 - **Software Developer & Database Specialist at Alvan Paint & Resin** (Jul 2022 – present). I'm responsible for **more than 15 internal business modules**: inventory, sales, orders, purchasing, accounting, cashier, maintenance, calibration, HR, QA/QC, asset management and master data.
 - **Founder of [Houshiva](https://houshiva.ir)** (2026 – present, part-time), a software studio that builds custom business applications.
